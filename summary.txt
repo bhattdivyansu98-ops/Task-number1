@@ -1,0 +1,5 @@
+Removed duplicate rows and filled missing values in Quantity, Unit_Price, and Gender.
+
+Standardized text entries for Gender, Country, and Customer_Name and unified all dates to dd-mm-yyyy format.
+
+Renamed columns to lowercase with underscores and ensured correct data types for analysis.
